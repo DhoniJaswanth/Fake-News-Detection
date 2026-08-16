@@ -1,8 +1,0 @@
-*.pkl
-*.joblib
-*.csv
-*.zip
-__pycache__/
-.venv/
-venv/
-.env
